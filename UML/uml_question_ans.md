@@ -22,3 +22,5 @@ class ElectricCar extends Car {
     console.log("Charging battery");
   }
 }
+
+![System Design Diagram](./uml.png)
