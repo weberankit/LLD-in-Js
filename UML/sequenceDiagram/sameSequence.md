@@ -1,3 +1,4 @@
+https://chatgpt.com/share/6b0854e9-e0e4-83e8-9a49-646b64df3354
 Sequence Diagrams --- Notes
 1. What is a Sequence Diagram?
 A Sequence Diagram is a UML behavioral diagram that shows how
